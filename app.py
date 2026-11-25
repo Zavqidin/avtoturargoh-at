@@ -9,3 +9,6 @@ def show_cars():
 def car_entry(plate, hour):
     parking[plate] = hour
     print(f"Kirdi: {plate}")
+
+def is_parked(plate):
+    return plate in parking
