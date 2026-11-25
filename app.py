@@ -12,3 +12,11 @@ def car_entry(plate, hour):
 
 def is_parked(plate):
     return plate in parking
+
+def car_exit(plate, exit_hour):
+    hours = exit_hour - parking.pop(plate)
+    print(f"Chiqdi: {plate}, {hours} soat")
+    return hours
+
+def parked_count():
+    return len(parking)
