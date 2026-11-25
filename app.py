@@ -1,4 +1,4 @@
-SOATLIK_TARIF = 5000  # so'm
+SOATLIK_TARIF = 7000  # so'm
 
 parking = {}
 
