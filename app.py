@@ -1,4 +1,4 @@
-SOATLIK_TARIF = 6000  # so'm
+SOATLIK_TARIF = 7000  # so'm
 
 parking = {}
 
@@ -20,3 +20,6 @@ def car_exit(plate, exit_hour):
 
 def parked_count():
     return len(parking)
+
+def calc_payment(hours):
+    return hours * SOATLIK_TARIF
