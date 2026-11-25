@@ -20,3 +20,6 @@ def car_exit(plate, exit_hour):
 
 def parked_count():
     return len(parking)
+
+def calc_payment(hours):
+    return hours * SOATLIK_TARIF
