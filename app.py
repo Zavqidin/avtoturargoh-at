@@ -23,3 +23,6 @@ def parked_count():
 
 def calc_payment(hours):
     return hours * SOATLIK_TARIF
+
+def search_car(q):
+    return [p for p in parking if q.lower() in p.lower()]
